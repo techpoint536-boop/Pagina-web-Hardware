@@ -1,0 +1,176 @@
+<!-- ============================================
+     PÁGINA DEL CARRITO / SHOPPING CART PAGE
+     OFF CODE: COMPLETE SHOPPING CART
+     Descripción: Página dedicada al carrito de compras
+     que muestra los productos agregados, resumen total,
+     y opciones para procesar compra o seguir comprando
+     ============================================ -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta Tags / Configuración del Documento -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Revisa tu carrito de compras en G-HARD.">
+  <meta name="theme-color" content="#0a0a0e">
+  
+  <!-- Favicon / Ícono de Pestaña -->
+  <link rel="icon" href="assets/logos/logo-primary.svg" type="image/svg+xml">
+  
+  <!-- Styles / Estilos CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Google Fonts / Fuentes de Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Page Title / Título de Página -->
+  <title>Carrito | G-HARD Hardware Gamer</title>
+</head>
+<body>
+  <!-- ============================================
+       BACKGROUND CIRCUIT / FONDO TEXTURA
+       OFF CODE: FIXED BACKGROUND TEXTURE
+       Descripción: Mismo patrón de circuito que en
+       la página principal para mantener consistencia visual
+       ============================================ -->
+  <div class="bg-circuit"></div>
+
+  <!-- ============================================
+       HEADER / CABECERA PRINCIPAL
+       OFF CODE: STICKY NAVIGATION HEADER
+       Descripción: Cabecera idéntica a la página principal
+       pero con el logo como link que retorna a index.html
+       y el botón de carrito deshabilitado (página del carrito)
+       ============================================ -->
+  <header class="main-header" role="banner">
+    <div class="container header-flex">
+      <!-- Logo & Brand con Link a Index -->
+      <a href="index.html" class="logo-wrap" aria-label="Volver a la página principal">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD Logo" class="main-logo" />
+        <span class="brandname">G-HARD</span>
+      </a>
+
+      <!-- Navigation Menu / Menú de Navegación -->
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html#catalogo" aria-label="Ir a productos">Productos</a></li>
+          <li><a href="index.html#nosotros" aria-label="Ir a sobre nosotros">Nosotros</a></li>
+          <li><a href="index.html#contacto" aria-label="Ir a contacto">Contacto</a></li>
+        </ul>
+
+        <!-- Cart Button / Botón Carrito (deshabilitado en esta página) -->
+        <a href="cart.html" class="cart-btn" aria-label="Estás en el carrito" aria-current="page">
+          <img src="assets/images/icons/icon-cart.svg" alt="">
+          <span class="cart-count" id="cart-count" hidden aria-live="polite">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================
+       MAIN CONTENT / CONTENIDO PRINCIPAL
+       OFF CODE: SHOPPING CART CONTAINER
+       Descripción: Contenedor principal de la página carrito
+       que muestra tanto el estado vacío como el carrito lleno
+       ============================================ -->
+  <main role="main">
+    <section class="cart-container">
+      <div class="container">
+        <!-- Cart Title / Título del Carrito -->
+        <h1 class="cart-title">Tu Carrito</h1>
+
+        <!-- Empty Cart Message / Mensaje de Carrito Vacío -->
+        <div id="cart-empty" class="cart-empty">
+          <h3>Tu carrito está vacío</h3>
+          <p>No hay productos agregados. ¡Vuelve a explorar nuestro catálogo!</p>
+          <a href="index.html#catalogo" class="btn-main">Ir a Productos</a>
+        </div>
+
+        <!-- Cart Content / Contenido del Carrito -->
+        <div id="cart-content" style="display: none;">
+          <!-- ============================================
+               CART ITEMS GRID / GRILLA DE ITEMS
+               OFF CODE: SHOPPING CART ITEMS
+               Descripción: Grilla que muestra todos los items
+               agregados al carrito con imagen, nombre,
+               cantidad y precio individual
+               ============================================ -->
+          <div id="cart-items" class="cart-items" role="list">
+            <!-- Los items del carrito se cargan aquí dinámicamente -->
+          </div>
+
+          <!-- ============================================
+               CART SUMMARY / RESUMEN DE COMPRA
+               OFF CODE: CART SUMMARY SECTION
+               Descripción: Panel lateral con resumen de:
+               - Cantidad total de artículos
+               - Subtotal
+               - Costo de envío (gratis)
+               - Total a pagar
+               - Botones de acción (continuar/procesar)
+               ============================================ -->
+          <div class="cart-summary">
+            <h3>Resumen de compra</h3>
+            
+            <!-- Cantidad de Artículos -->
+            <div class="summary-row">
+              <strong>Cantidad de artículos:</strong>
+              <span id="summary-qty">0</span>
+            </div>
+            
+            <!-- Subtotal -->
+            <div class="summary-row">
+              <strong>Subtotal:</strong>
+              <span id="summary-subtotal">$0</span>
+            </div>
+            
+            <!-- Envío -->
+            <div class="summary-row">
+              <strong>Envío:</strong>
+              <span id="summary-shipping">Gratis</span>
+            </div>
+            
+            <!-- Total -->
+            <div class="summary-total">
+              <span>Total:</span>
+              <span id="summary-total">$0</span>
+            </div>
+
+            <!-- Cart Action Buttons / Botones de Acción -->
+            <div class="cart-actions">
+              <a href="index.html#catalogo" class="btn-continue">← Seguir comprando</a>
+              <button class="btn-checkout" id="checkout-btn">Procesar compra</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       FOOTER / PIE DE PÁGINA
+       OFF CODE: PAGE FOOTER
+       Descripción: Pie de página idéntico al de
+       la página principal manteniendo consistencia
+       ============================================ -->
+  <footer role="contentinfo">
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD" class="footer-logo" />
+        <span>G-HARD</span>
+      </div>
+      <span class="footer-copy">© 2025 G-HARD — Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       SCRIPTS / SCRIPTS DEL CARRITO
+       OFF CODE: CART PAGE JAVASCRIPT
+       Descripción: Script específico para la página
+       del carrito que maneja la visualización de items,
+       cálculo de totales y gestión de localStorage
+       ============================================ -->
+  <script src="js/cart.js"></script>
+</body>
+</html>

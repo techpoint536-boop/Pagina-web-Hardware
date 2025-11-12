@@ -1,0 +1,44 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Memoria ADATA XPG Lancer DDR5 16GB 7200MHz",
+    "specs": "DDR5 | 16GB | 7200MHz | RGB",
+    "price": 42999,
+    "image": "assets/images/products/ram-portada-1.png"
+  },
+  {
+    "id": 2,
+    "name": "NVIDIA GeForce RTX 3070 AORUS",
+    "specs": "8GB GDDR6 | PCIe 4.0",
+    "price": 189999,
+    "image": "assets/images/products/gpu1.png"
+  },
+  {
+    "id": 3,
+    "name": "TUF Gaming Z790-Plus WiFi",
+    "specs": "Motherboard | LGA1700 | WiFi 6",
+    "price": 124499,
+    "image": "assets/images/products/mobo1.png"
+  },
+  {
+    "id": 4,
+    "name": "Samsung 990 EVO SSD M.2 PCIe 4.0 NVMe",
+    "specs": "1TB | NVMe | Alto rendimiento",
+    "price": 59999,
+    "image": "assets/images/products/ssd1.png"
+  },
+  {
+    "id": 5,
+    "name": "Fuente PC Gamer XPG Pylon 750W ATX 80 Plus Bronze",
+    "specs": "750W | 80+ Bronze | ATX",
+    "price": 28999,
+    "image": "assets/images/products/psu1.webp"
+  },
+  {
+    "id": 6,
+    "name": "ARCTIC Liquid Freezer II 360 A-RGB",
+    "specs": "Líquida | 360mm | RGB | Multi-socket",
+    "price": 47999,
+    "image": "assets/images/products/cooler1.png"
+  }
+]

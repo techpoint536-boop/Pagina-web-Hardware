@@ -1,0 +1,234 @@
+﻿<!-- ============================================
+     PÁGINA PRINCIPAL / MAIN PAGE - REDISEÑO v2.1
+     OFF CODE: COMPLETE HTML DOCUMENT WITH ICONS
+     Descripción: Página principal mejorada con:
+     - Iconos SVG integrados en todas las secciones
+     - Mejor distribución de imágenes
+     - Animaciones suaves y movimientos sutiles
+     - Compatible con dark mode y light mode
+     ============================================ -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta Tags / Configuración del Documento -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hardware gamer premium seleccionado. Santa Fe, Argentina. Envíos a todo el país.">
+  <meta name="theme-color" content="#0a0a0e">
+  <meta name="author" content="G-HARD Hardware Gamer">
+  <meta name="keywords" content="hardware, gamer, pc, componentes, santa fe">
+  
+  <!-- Favicon / Ícono de Pestaña -->
+  <link rel="icon" href="assets/logos/logo-primary.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logos/logo-primary.svg">
+  
+  <!-- Styles / Estilos CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Google Fonts / Fuentes de Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Page Title / Título de Página -->
+  <title>G-HARD | Hardware Gamer Premium Argentina</title>
+</head>
+<body>
+  <!-- ============================================
+       BACKGROUND CIRCUIT / FONDO TEXTURA
+       OFF CODE: FIXED BACKGROUND TEXTURE
+       Descripción: Elemento decorativo fijo que
+       muestra patrón de circuito detrás del contenido
+       ============================================ -->
+  <div class="bg-circuit"></div>
+
+  <!-- ============================================
+       HEADER / CABECERA PRINCIPAL
+       OFF CODE: STICKY NAVIGATION HEADER
+       Descripción: Barra de navegación sticky con
+       logo, menú y botón de carrito con ícono SVG
+       ============================================ -->
+  <header class="main-header" role="banner">
+    <div class="container header-flex">
+      <!-- Logo & Brand / Logo y Marca -->
+      <div class="logo-wrap">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD Logo" class="main-logo" />
+        <span class="brandname">G-HARD</span>
+      </div>
+
+      <!-- Navigation Menu / Menú de Navegación -->
+      <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#catalogo" aria-label="Ir a productos">Productos</a></li>
+          <li><a href="#nosotros" aria-label="Ir a sobre nosotros">Nosotros</a></li>
+          <li><a href="#contacto" aria-label="Ir a contacto">Contacto</a></li>
+        </ul>
+
+        <!-- Cart Button / Botón Carrito -->
+        <a href="cart.html" id="cart-btn" class="cart-btn" aria-label="Ver carrito de compras" role="button">
+          <img src="assets/images/icons/icon-cart.svg" alt="" class="cart-icon">
+          <span class="cart-count" id="cart-count" hidden aria-live="polite">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO SECTION / SECCIÓN HERO
+       OFF CODE: FULL-WIDTH HERO WITH BACKGROUND
+       Descripción: Sección hero mejorada con
+       mejor distribución de imagen y contenido
+       ============================================ -->
+  <section class="hero" role="region" aria-label="Sección principal del sitio">
+    <img 
+      src="assets/images/hero/hero-setup.png" 
+      loading="eager" 
+      alt="Setup gamer elegante con componentes premium" 
+      class="hero-bg-img"
+    >
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h1>
+          Potencia.<br>
+          Estilo.<br>
+          Velocidad.
+        </h1>
+        <p>
+          Hardware gamer premium seleccionado.<br>
+          Santa Fe, Argentina · Envíos a todo el país.
+        </p>
+        <a href="#catalogo" class="btn-main" aria-label="Ver catálogo de productos">Ver catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MAIN CONTENT / CONTENIDO PRINCIPAL
+       OFF CODE: PAGE MAIN CONTENT WRAPPER
+       ============================================ -->
+  <main role="main">
+    <!-- ============================================
+         PRODUCTS SECTION / SECCIÓN DE PRODUCTOS
+         OFF CODE: CATALOG & PRODUCTS GRID MEJORADO
+         ============================================ -->
+    <section id="catalogo" class="catalog" role="region" aria-label="Catálogo de productos">
+      <div class="container">
+        <h2>Productos destacados</h2>
+        <div id="products-grid" class="products-grid" role="list">
+          <!-- Las tarjetas se cargan dinámicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION / SECCIÓN SOBRE NOSOTROS
+         OFF CODE: ABOUT US WITH SVG ICONS
+         Descripción: Sección mejorada con iconos SVG:
+         - icon-warranty.svg (Garantía)
+         - icon-shipping.svg (Envíos)
+         - icon-gabinete.svg (Hardware premium)
+         - icon-apoyo.svg (Asesoría)
+         ============================================ -->
+    <section id="nosotros" role="region" aria-label="Sobre nosotros">
+      <div class="container">
+        <h2>Tu partner en gaming</h2>
+        <div class="about-content">
+          <!-- Card 1: Garantía Oficial con icon-warranty.svg -->
+          <div class="info-box">
+            <img src="assets/images/icons/icon-warranty.svg" alt="" class="info-box__icon">
+            <h3>Garantía oficial</h3>
+            <ul>
+              <li>Todos nuestros productos cuentan con garantía oficial del fabricante</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: Envíos con icon-shipping.svg -->
+          <div class="info-box">
+            <img src="assets/images/icons/icon-shipping.svg" alt="" class="info-box__icon">
+            <h3>Envíos a todo el país</h3>
+            <ul>
+              <li>Desde Santa Fe Capital, enviamos a cualquier punto de Argentina</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Hardware Premium con icon-gabinete.svg -->
+          <div class="info-box">
+            <img src="assets/images/icons/icon-gabinete.svg" alt="" class="info-box__icon">
+            <h3>Hardware premium</h3>
+            <ul>
+              <li>Seleccionamos solo los mejores componentes del mercado</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Asesoría Gamer con icon-apoyo.svg -->
+          <div class="info-box">
+            <img src="assets/images/icons/icon-apoyo.svg" alt="" class="info-box__icon">
+            <h3>Asesoría gamer real</h3>
+            <ul>
+              <li>Somos gamers, te ayudamos a armar el setup perfecto</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION / SECCIÓN DE CONTACTO
+         OFF CODE: CONTACT CARDS WITH SVG ICONS
+         Descripción: Sección mejorada con iconos SVG:
+         - icon-whatsapp.svg (WhatsApp)
+         - icon-correo-electronico.svg (Email)
+         - icon-ubicacion.svg (Ubicación)
+         ============================================ -->
+    <section id="contacto" role="region" aria-label="Información de contacto">
+      <div class="container">
+        <h2>Hablemos de tu setup ideal</h2>
+        <div class="contact-content">
+          <!-- Contact Card 1: WhatsApp con icon-whatsapp.svg -->
+          <div class="contact-card">
+            <h4>WhatsApp</h4>
+            <img src="assets/images/icons/icon-whatsapp.svg" alt="" class="contact-card__icon">
+            <p>Contactanos</p>
+            <a href="https://wa.me/5493425236089" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">+54 9 3425 236089</a>
+          </div>
+
+          <!-- Contact Card 2: Email con icon-correo-electronico.svg -->
+          <div class="contact-card">
+            <h4>Email</h4>
+            <img src="assets/images/icons/icon-correo-electronico.svg" alt="" class="contact-card__icon">
+            <p>info@g-hard.com</p>
+            <a href="mailto:info@g-hard.com" aria-label="Enviar email a G-HARD">Envía tu mensaje</a>
+          </div>
+
+          <!-- Contact Card 3: Ubicación con icon-ubicacion.svg -->
+          <div class="contact-card">
+            <h4>Ubicación</h4>
+            <img src="assets/images/icons/icon-ubicacion.svg" alt="" class="contact-card__icon">
+            <p>Santa Fe Capital, Argentina</p>
+            <a href="#" aria-label="Horario de atención">Lunes a Viernes 9:00 - 18:00hs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       FOOTER / PIE DE PÁGINA
+       OFF CODE: PAGE FOOTER MEJORADO
+       ============================================ -->
+  <footer role="contentinfo">
+    <div class="container footer-flex">
+      <div class="footer-brand">
+        <img src="assets/logos/logo-primary.svg" alt="G-HARD" class="footer-logo" />
+        <span>G-HARD</span>
+      </div>
+      <span class="footer-copy">© 2025 G-HARD — Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       SCRIPTS / SCRIPTS
+       OFF CODE: JAVASCRIPT FILES
+       ============================================ -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>
